@@ -1,0 +1,18 @@
+{
+  "name": "Spokesman Coffee",
+  "category": "Coffee shop",
+  "address": "440 E St Elmo Rd A2, Austin, TX 78745",
+  "rating": 4.7,
+  "reviewsCount": 1110,
+  "contactFound": true,
+  "_contact": {
+    "emails": [
+      "south@spokesmancoffee.com",
+      "highland@spokesmancoffee.com",
+      "pflugerville@spokesmancoffee.com"
+    ],
+    "phones": [
+      "5125869657"
+    ]
+  }
+}
